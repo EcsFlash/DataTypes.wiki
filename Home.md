@@ -17,4 +17,5 @@
 * [AVL-деревья. Деревья Фибоначчи]
 * [Хеши на списках]
 * [Хеши без списков](https://github.com/EcsFlash/DataTypes/wiki/Чего-блять%3F-или-Хеши-на-массивах)
+* [Хеши. Теория](https://github.com/EcsFlash/DataTypes/wiki/Хеши.-Теория)
 
