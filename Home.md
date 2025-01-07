@@ -13,7 +13,7 @@
 * [Очередь через список](https://github.com/EcsFlash/DataTypes/wiki/Очереди-на-списках)
 * [Бинарное деревья](https://github.com/EcsFlash/DataTypes/wiki/Бинарные-деревья)
 * [Обходы деревьев](https://github.com/EcsFlash/DataTypes/wiki/Обходы-деревьев)
-* [Бинарное дерево поиска]
+* [Бинарное дерево поиска](https://github.com/EcsFlash/DataTypes/wiki/Бинарное-дерево-поиска)
 * [Идеально сбалансированное дерево]
 * [AVL-деревья. Деревья Фибоначчи]
 * [Хеши на списках](https://github.com/EcsFlash/DataTypes/wiki/Таблицы,-списки,-две-коллизии)
