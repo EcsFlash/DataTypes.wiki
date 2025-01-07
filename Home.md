@@ -15,7 +15,7 @@
 * [Обходы деревьев](https://github.com/EcsFlash/DataTypes/wiki/Обходы-деревьев)
 * [Бинарное дерево поиска](https://github.com/EcsFlash/DataTypes/wiki/Бинарное-дерево-поиска)
 * [Идеально сбалансированное дерево]
-* [AVL-деревья. Деревья Фибоначчи]
+* [AVL-деревья. Деревья Фибоначчи](https://github.com/EcsFlash/DataTypes/wiki/AVL-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F)
 * [Деревья 2-3](https://github.com/EcsFlash/DataTypes/wiki/Деревья-2‐3)
 * [Деревья 2-3-4](https://github.com/EcsFlash/DataTypes/wiki/%D0%92%D1%81%D0%B5-%D0%BE-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F%D1%85-2%E2%80%903%E2%80%904)
 * [Хеши на списках](https://github.com/EcsFlash/DataTypes/wiki/Таблицы,-списки,-две-коллизии)
