@@ -11,6 +11,7 @@
 * [Пример стека: вычисление значения формулы](https://github.com/EcsFlash/DataTypes/wiki/Пример-стека:-вычисление-значения-формулы)
 * [Очередь через циклический массив](https://github.com/EcsFlash/DataTypes/wiki/Очереди-на-массивах)
 * [Очередь через список](https://github.com/EcsFlash/DataTypes/wiki/Очереди-на-списках)
+* [Деревья. Основные определения. Применение деревьев.](https://github.com/EcsFlash/DataTypes/wiki/Деревья.-Основные-определения.-Применение-деревьев.)
 * [Бинарное деревья](https://github.com/EcsFlash/DataTypes/wiki/Бинарные-деревья)
 * [Обходы деревьев](https://github.com/EcsFlash/DataTypes/wiki/Обходы-деревьев)
 * [Бинарное дерево поиска](https://github.com/EcsFlash/DataTypes/wiki/Бинарное-дерево-поиска)
