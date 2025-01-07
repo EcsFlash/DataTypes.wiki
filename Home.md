@@ -16,7 +16,8 @@
 * [Обходы деревьев](https://github.com/EcsFlash/DataTypes/wiki/Обходы-деревьев)
 * [Бинарное дерево поиска](https://github.com/EcsFlash/DataTypes/wiki/Бинарное-дерево-поиска)
 * [Идеально сбалансированное дерево]
-* [AVL-деревья. Деревья Фибоначчи](https://github.com/EcsFlash/DataTypes/wiki/AVL-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F)
+* [AVL-деревья](https://github.com/EcsFlash/DataTypes/wiki/AVL-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F)
+* [Деревья Фибоначчи](https://github.com/EcsFlash/DataTypes/wiki/Деревья-фибоначи)
 * [Деревья 2-3](https://github.com/EcsFlash/DataTypes/wiki/Деревья-2‐3)
 * [Деревья 2-3-4](https://github.com/EcsFlash/DataTypes/wiki/%D0%92%D1%81%D0%B5-%D0%BE-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F%D1%85-2%E2%80%903%E2%80%904)
 * [Красно-черные деревья](https://github.com/EcsFlash/DataTypes/wiki/Красно‐черные-деревья.-Определение.-Правила-размещения-данных-в-узлах.-Представление-узла.)
