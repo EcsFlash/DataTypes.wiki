@@ -16,6 +16,7 @@
 * [Бинарное дерево поиска](https://github.com/EcsFlash/DataTypes/wiki/Бинарное-дерево-поиска)
 * [Идеально сбалансированное дерево]
 * [AVL-деревья. Деревья Фибоначчи]
+* [Деревья 2-3](https://github.com/EcsFlash/DataTypes/wiki/Деревья-2‐3)
 * [Хеши на списках](https://github.com/EcsFlash/DataTypes/wiki/Таблицы,-списки,-две-коллизии)
 * [Хеши без списков](https://github.com/EcsFlash/DataTypes/wiki/Какие-к-черту-таблицы-и-причем-тут-хеш‐функции)
 * [Хеши. Теория](https://github.com/EcsFlash/DataTypes/wiki/Хеши.-Теория)
