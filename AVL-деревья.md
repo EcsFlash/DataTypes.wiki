@@ -68,7 +68,7 @@ void commitHeight(Node* node)
 void RightRotation(Node*& p)
 {
 
-	TreeNode* q = p->left;
+	Node* q = p->left;
 	p->left = q->right;
 	q->right = p;
 	commitHeight(p);
@@ -80,7 +80,7 @@ void RightRotation(Node*& p)
 ```c++
 void LeftRotation(Node*& p)
 {
-	TreeNode* q = p->right;
+	Node* q = p->right;
 	p->right = q->left;
 	q->left = p;
 	commitHeight(p);
@@ -92,7 +92,7 @@ void LeftRotation(Node*& p)
 
 ![image](https://github.com/user-attachments/assets/c91eb302-2e4f-453f-9fee-322d80901596)
 
-Анализ возможных случаев в рамках данной ситуации показывает, что для исправления расбалансировки в узле p достаточно выполнить либо простой поворот влево вокруг p, либо так называемый большой поворот влево вокруг того же p. Простой поворот выполняется при условии, что высота левого поддерева узла q больше высоты его правого поддерева: h(s)≤h(D).
+Анализ возможных случаев в рамках данной ситуации показывает, что для исправления разбалансировки в узле p достаточно выполнить либо простой поворот влево вокруг p, либо так называемый большой поворот влево вокруг того же p. Простой поворот выполняется при условии, что высота левого поддерева узла q больше высоты его правого поддерева: h(s)≤h(D).
 
 ![image](https://github.com/user-attachments/assets/19f0a52a-95bb-4729-8398-c51a351b3b7a)
 
@@ -132,7 +132,7 @@ void balance(Node*& p)
 private:
 void Insert(Node*& node, T elem) {
 	if (node == nullptr) {
-		node = new Node{ elem, 1, nullptr, nullptr };
+		node = new Node(elem);
 	}
 	else if (elem < node->data) {
 		Insert(node->left, elem);
