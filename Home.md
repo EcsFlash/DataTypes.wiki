@@ -26,5 +26,6 @@
 * [Хеши без списков](https://github.com/EcsFlash/DataTypes/wiki/Какие-к-черту-таблицы-и-причем-тут-хеш‐функции)
 * [Хеши. Теория](https://github.com/EcsFlash/DataTypes/wiki/Хеши.-Теория)
 * [Кто такой Ожегов и почему мы проходим словари?](https://github.com/EcsFlash/DataTypes/wiki/Словари)
+* [Алгоритмы. Сложность, пространство, время](https://github.com/EcsFlash/DataTypes/wiki/Временная-и-пространственная-эффективность-алгоритма)
 * [Сортировка пузырьком](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-пузырьком,-серьезно%3F)
 * [Синяя или правая таблетка? Сортировка выбором.](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-выбором)
