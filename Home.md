@@ -25,7 +25,8 @@
 * [Хеши на списках](https://github.com/EcsFlash/DataTypes/wiki/Таблицы,-списки,-две-коллизии)
 * [Хеши без списков](https://github.com/EcsFlash/DataTypes/wiki/Какие-к-черту-таблицы-и-причем-тут-хеш‐функции)
 * [Хеши. Теория](https://github.com/EcsFlash/DataTypes/wiki/Хеши.-Теория)
-* [Кто такой сука Ожегов и почему мы проходим словари?](https://github.com/EcsFlash/DataTypes/wiki/Словари)
+* [Кто такой сука Ожегов и почему мы проходим словари?(ЭТО ТОЖЕ 2ой СЕМЕСТР)](https://github.com/EcsFlash/DataTypes/wiki/Словари)
+## ТОМ 2
 * [Алгоритмы. Сложность, пространство, время](https://github.com/EcsFlash/DataTypes/wiki/Временная-и-пространственная-эффективность-алгоритма)
 * [Алгоритмы. Почему именно Go, и как с этим жить?]
 * [Сортировка пузырьком](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-пузырьком,-серьезно%3F)
