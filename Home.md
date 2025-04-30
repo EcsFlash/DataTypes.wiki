@@ -27,6 +27,7 @@
 * [Хеши. Теория](https://github.com/EcsFlash/DataTypes/wiki/Хеши.-Теория)
 * [Кто такой сука Ожегов и почему мы проходим словари?](https://github.com/EcsFlash/DataTypes/wiki/Словари)
 * [Алгоритмы. Сложность, пространство, время](https://github.com/EcsFlash/DataTypes/wiki/Временная-и-пространственная-эффективность-алгоритма)
+* [Алгоритмы. Почему именно Go, и как с этим жить?]
 * [Сортировка пузырьком](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-пузырьком,-серьезно%3F)
 * [Синяя или правая таблетка? Сортировка выбором.](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-выбором)
 * [Сортировка слиянием](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-cлиянием)
