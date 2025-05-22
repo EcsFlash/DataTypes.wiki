@@ -34,7 +34,7 @@
 * [Сортировка пузырьком](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-пузырьком,-серьезно%3F)
 * [Синяя или правая таблетка? Сортировка выбором.](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-выбором)
 * [Сортировка слиянием](https://github.com/EcsFlash/DataTypes/wiki/Сортировка-cлиянием)
-* Математический анализ нерекурсивных алгоритмов
+* [Математический анализ нерекурсивных алгоритмов](https://github.com/EcsFlash/DataTypes/wiki/Математический-анализ-нерекурсивных-алгоритмов)
 * Математический анализ рекурсивных алгоритмов
 * [Метод грубой силы](https://github.com/EcsFlash/DataTypes/wiki/Метод-грубой-силы)
 * [Поиск подстрок методом грубой силы](https://github.com/EcsFlash/DataTypes/wiki/Поиск-подстрок)
