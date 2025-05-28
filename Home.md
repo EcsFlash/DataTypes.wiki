@@ -63,7 +63,7 @@
 * [Генерация подмножеств + В ПЛОТНОМ ПОРЯДКЕ](https://github.com/EcsFlash/DataTypes/wiki/Генерация-подмножеств)
 * [Код Грея](https://github.com/EcsFlash/DataTypes/wiki/Код-Грея)
 * [Генерация подмножеств с использованием кода Грея](https://github.com/EcsFlash/DataTypes/wiki/Генерация-подмножеств-с-использованием-кода-Грея)
-* Вычисление медианы
+* [Вычисление медианы](https://github.com/EcsFlash/DataTypes/wiki/Вычисление-медианы)
 * Метод динамического программирования
 * [Вычисление биномиальных коэффициентов](https://github.com/EcsFlash/DataTypes/wiki/Вычисление-биномиальных-коэффициентов)
 * [Алгоритм Воршалла](https://github.com/EcsFlash/DataTypes/wiki/Алгоритм-Уоршалла(да,-фамилия-пишется-именно-так))
