@@ -60,8 +60,7 @@
 * [Поиск в глубину в графе](https://github.com/EcsFlash/DataTypes/wiki/Поиск-в-глубину-в-графе)
 * [Поиск в ширину в графе](https://github.com/EcsFlash/DataTypes/wiki/Поиск-в-ширину-в-графе)
 * [Генерация перестановок. Алгоритм Джонсона-Троттера](https://github.com/EcsFlash/DataTypes/wiki/Генерация-перестановок.-Алгоритм-Джонсона‐Троттера)
-* [Генерация подмножеств](https://github.com/EcsFlash/DataTypes/wiki/Генерация-подмножеств)
-* Генерация подмножеств в плотном порядке
+* [Генерация подмножеств + В ПЛОТНОМ ПОРЯДКЕ](https://github.com/EcsFlash/DataTypes/wiki/Генерация-подмножеств)
 * [Код Грея](https://github.com/EcsFlash/DataTypes/wiki/Код-Грея)
 * [Генерация подмножеств с использованием кода Грея](https://github.com/EcsFlash/DataTypes/wiki/Генерация-подмножеств-с-использованием-кода-Грея)
 * Вычисление медианы
