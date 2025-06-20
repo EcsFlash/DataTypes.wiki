@@ -64,7 +64,7 @@
 * [Код Грея](https://github.com/EcsFlash/DataTypes/wiki/Код-Грея)
 * [Генерация подмножеств с использованием кода Грея](https://github.com/EcsFlash/DataTypes/wiki/Генерация-подмножеств-с-использованием-кода-Грея)
 * [Вычисление медианы](https://github.com/EcsFlash/DataTypes/wiki/Вычисление-медианы)
-* Метод динамического программирования
+* [Метод динамического программирования](https://github.com/EcsFlash/DataTypes/wiki/Метод-динамического-программирования)
 * [Вычисление биномиальных коэффициентов](https://github.com/EcsFlash/DataTypes/wiki/Вычисление-биномиальных-коэффициентов)
 * [Алгоритм Воршалла](https://github.com/EcsFlash/DataTypes/wiki/Алгоритм-Уоршалла(да,-фамилия-пишется-именно-так))
 * [Алгоритм Флойда поиска кратчайших путей между всеми парами вершин графа](https://github.com/EcsFlash/DataTypes/wiki/Долой-негров)
